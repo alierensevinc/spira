@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spira — Mindful Breathing for Focus, Calm &amp; Sleep</title>
+  <meta name="description" content="Spira is a mindful breathing companion for iOS. Stress less, sleep better, and focus more with neuroscience-backed breathing rhythms, gentle haptics, and Apple Health Mindful Minutes." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="Spira App Icon" class="brand-icon" />
+        <span>Spira</span>
+        <span class="brand-tag">Mindful Breathing</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#rhythms">Rhythms</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#science">Science</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="terms-and-conditions.html">Terms</a></li>
+      </ul>
+      <a href="#experience" class="btn-primary">
+        <span>Explore App</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow-pill">
+          <span class="eyebrow-dot"></span>
+          <span>Mindfulness &amp; Physiology</span>
+        </div>
+        <h1>Your breath is your <span>anchor.</span></h1>
+        <p class="hero-lead">
+          Breathing is the only autonomic system you can consciously steer in real time. Just two minutes of slow, rhythmic breathing stimulates your vagus nerve, lowers cortisol, and restores calm.
+        </p>
+        <div class="hero-actions">
+          <a href="#try-breathe" class="btn-primary">Try Interactive Breath</a>
+          <a href="#rhythms" class="btn-secondary">Explore 5 Rhythms</a>
+        </div>
+        <div class="hero-badges">
+          <div class="hero-badge-item">
+            <span class="hero-badge-icon" style="background: #EAF3FA; color: #5B9BD5;">✦</span>
+            <span>Sight &amp; Taptic Guidance</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-icon" style="background: #E9F5EF; color: #59A38C;">♥</span>
+            <span>Apple Health Sync</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-icon" style="background: #F1ECF9; color: #8579C6;">🔒</span>
+            <span>100% On-Device Privacy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-banner-card">
+          <img src="assets/hero-banner.jpeg" alt="Spira Mindful Breathing iPhone Preview" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Breathing Preview -->
+  <section id="try-breathe" class="section">
+    <div class="container">
+      <div class="interactive-card">
+        <div class="orb-stage">
+          <div id="orbOuter" class="orb-outer">
+            <div id="orbInner" class="orb-inner">
+              <span id="orbLabel" class="orb-phase-label">Inhale</span>
+              <span id="orbTimer" class="orb-timer">4</span>
+            </div>
+          </div>
+          <p id="orbInstruction" class="orb-caption">Breathe in slowly and evenly through your nose</p>
+        </div>
+
+        <div class="interactive-controls">
+          <span class="section-eyebrow">LIVE PREVIEW</span>
+          <h3>Feel the Spira rhythm right now</h3>
+          <p>
+            Follow the expanding pastel bloom—or in the iOS app, close your eyes completely and breathe along with gentle iOS Taptic Engine pulses.
+          </p>
+          <div class="preset-tabs">
+            <button class="preset-btn active" data-preset="box">
+              <span class="dot" style="background: #5B9BD5;"></span>
+              Box (4·4·4·4)
+            </button>
+            <button class="preset-btn" data-preset="relax">
+              <span class="dot" style="background: #8579C6;"></span>
+              4-7-8 Relax
+            </button>
+            <button class="preset-btn" data-preset="energy">
+              <span class="dot" style="background: #C48A47;"></span>
+              Awake (4·2·4)
+            </button>
+            <button class="preset-btn" data-preset="sigh">
+              <span class="dot" style="background: #59A38C;"></span>
+              Physiological Sigh (2+1·6)
+            </button>
+          </div>
+          <p id="presetScienceNote" style="font-size: 0.9rem; margin-bottom: 0;">
+            <strong>Science Note:</strong> Symmetrical breath holds stabilize heart rate variability (HRV) and sharpen prefrontal cortex focus.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Signature Rhythms -->
+  <section id="rhythms" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">TAILORED FOR EVERY STATE OF MIND</span>
+        <h2 class="section-title">Choose a rhythm for your need</h2>
+        <p class="section-subtitle">
+          Five evidence-based breathing patterns designed to shift your nervous system within 60 to 120 seconds.
+        </p>
+      </div>
+
+      <div class="rhythms-grid">
+        <div class="rhythm-card box">
+          <div>
+            <div class="rhythm-top">
+              <span class="rhythm-dot" style="background: #5B9BD5;"></span>
+              <span class="rhythm-need" style="color: #5B9BD5;">Steady Focus</span>
+            </div>
+            <h3 class="rhythm-title">Box Breathing</h3>
+            <div class="rhythm-sub">Focus &amp; Balance</div>
+            <p class="rhythm-desc">
+              Four equal phases to steady your mind and nervous system. Ideal before important meetings, deep work sessions, or whenever your thoughts feel scattered.
+            </p>
+          </div>
+          <div class="rhythm-pattern" style="color: #5B9BD5;">4 · 4 · 4 · 4</div>
+        </div>
+
+        <div class="rhythm-card relax">
+          <div>
+            <div class="rhythm-top">
+              <span class="rhythm-dot" style="background: #8579C6;"></span>
+              <span class="rhythm-need" style="color: #8579C6;">Rest &amp; Sleep</span>
+            </div>
+            <h3 class="rhythm-title">4-7-8 Relax</h3>
+            <div class="rhythm-sub">Sleep &amp; Deep Calm</div>
+            <p class="rhythm-desc">
+              A natural tranquilizer for the nervous system before rest. Making the exhale twice as long as the inhale strongly activates vagal tone and lowers cortisol.
+            </p>
+          </div>
+          <div class="rhythm-pattern" style="color: #8579C6;">4 · 7 · 8</div>
+        </div>
+
+        <div class="rhythm-card energy">
+          <div>
+            <div class="rhythm-top">
+              <span class="rhythm-dot" style="background: #C48A47;"></span>
+              <span class="rhythm-need" style="color: #C48A47;">Morning Boost</span>
+            </div>
+            <h3 class="rhythm-title">Awake &amp; Energy</h3>
+            <div class="rhythm-sub">Morning Clarity</div>
+            <p class="rhythm-desc">
+              Crisp diaphragmatic rhythm to gently awaken body and mind. Boosts circulation and mental alertness without triggering caffeine stress.
+            </p>
+          </div>
+          <div class="rhythm-pattern" style="color: #C48A47;">4 · 2 · 4</div>
+        </div>
+
+        <div class="rhythm-card sigh">
+          <div>
+            <div class="rhythm-top">
+              <span class="rhythm-dot" style="background: #59A38C;"></span>
+              <span class="rhythm-need" style="color: #59A38C;">Instant Calm</span>
+            </div>
+            <h3 class="rhythm-title">Physiological Sigh</h3>
+            <div class="rhythm-sub">Panic &amp; Stress Relief</div>
+            <p class="rhythm-desc">
+              Double inhale followed by a long sigh to rapidly offload carbon dioxide and reduce autonomic arousal in real time.
+            </p>
+          </div>
+          <div class="rhythm-pattern" style="color: #59A38C;">2 + 1 · 6</div>
+        </div>
+
+        <div class="rhythm-card custom">
+          <div style="flex: 1;">
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px;">
+              <span class="rhythm-dot" style="background: #6A8CAF;"></span>
+              <span class="rhythm-need" style="color: #6A8CAF;">Free Mode · Your Personal Pace</span>
+            </div>
+            <h3 class="rhythm-title">Custom Rhythm</h3>
+            <p class="rhythm-desc" style="margin-bottom: 0;">
+              Tailor every phase duration independently—Inhale, Hold, Exhale, and Rest—to match your lung capacity, meditation, pranayama, or heart-rate coherence goal.
+            </p>
+          </div>
+          <div class="rhythm-pattern" style="color: #6A8CAF; font-size: 1.2rem; white-space: nowrap;">
+            Inhale · Hold · Exhale · Rest (4 · 2 · 6 · 0)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Showcase & Screenshots -->
+  <section id="experience" class="section" style="padding-top: 24px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">DESIGNED FOR SERENITY</span>
+        <h2 class="section-title">Stress Less. Sleep Better. Focus More.</h2>
+        <p class="section-subtitle">
+          A calm, distraction-free iOS experience crafted with warm pastel surfaces, fluid motion, and mindful progress tracking.
+        </p>
+      </div>
+
+      <!-- 4 Picasso App Store Showcase Cards -->
+      <div class="showcase-grid">
+        <div class="showcase-item">
+          <img src="assets/showcase-1.jpeg" alt="Stress Less, Sleep Better, Focus More" loading="lazy" />
+        </div>
+        <div class="showcase-item">
+          <img src="assets/showcase-2.jpeg" alt="Guided Breathing" loading="lazy" />
+        </div>
+        <div class="showcase-item">
+          <img src="assets/showcase-3.jpeg" alt="Reduce Anxiety with Custom Rhythm" loading="lazy" />
+        </div>
+        <div class="showcase-item">
+          <img src="assets/showcase-4.jpeg" alt="Find Your Rhythm - Insights and Care" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- 4 Direct App Screens -->
+      <div class="screens-strip">
+        <div class="screen-frame">
+          <img src="assets/screen-home.png" alt="Spira Home Screen - Choose a rhythm" loading="lazy" />
+          <span>Home &amp; Streaks</span>
+        </div>
+        <div class="screen-frame">
+          <img src="assets/screen-box.png" alt="Box Breathing Exercise Screen" loading="lazy" />
+          <span>Box Breathing &amp; Mood Check-In</span>
+        </div>
+        <div class="screen-frame">
+          <img src="assets/screen-custom.png" alt="Custom Rhythm Builder Screen" loading="lazy" />
+          <span>Custom Rhythm Timings</span>
+        </div>
+        <div class="screen-frame">
+          <img src="assets/screen-insights.png" alt="Insights, Daily Reminders & Apple Health" loading="lazy" />
+          <span>Insights, Reminders &amp; Apple Health</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Care & Habit Features -->
+  <section class="section" style="padding-top: 24px;">
+    <div class="container">
+      <div class="care-grid">
+        <div class="care-card">
+          <div class="care-icon" style="background: #EAF3FA; color: #5B9BD5;">📊</div>
+          <h3>Mindful Insights &amp; Mood Check-Ins</h3>
+          <p>
+            Log how you feel before and after each session—from Stressed or Tense to Calm and Serene—and watch your weekly Mindful Minutes and day streak grow.
+          </p>
+        </div>
+        <div class="care-card">
+          <div class="care-icon" style="background: #E9F5EF; color: #59A38C;">🔔</div>
+          <h3>Daily Micro-Reminders</h3>
+          <p>
+            Build a sustainable two-minute breathing habit with gentle local notifications at your preferred times (08:30 AM, 01:00 PM, 06:30 PM, or 10:00 PM).
+          </p>
+        </div>
+        <div class="care-card">
+          <div class="care-icon" style="background: #F7E3DC; color: #C48372;">♥</div>
+          <h3>Apple Health Integration</h3>
+          <p>
+            Automatically sync completed breathing sessions as Mindful Minutes in Apple Health while keeping all of your wellness history private on your device.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science Section -->
+  <section id="science" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">MINDFULNESS &amp; PHYSIOLOGY</span>
+        <h2 class="section-title">Why intentional breathing changes how you feel</h2>
+        <p class="section-subtitle">
+          Consciously slowing and shaping your breath directly signals the brainstem and vagus nerve—lowering heart rate, stabilizing blood pressure, and restoring mental clarity.
+        </p>
+      </div>
+
+      <div class="science-grid">
+        <div class="science-card" style="background: #EAF3FA;">
+          <span class="science-category" style="color: #5B9BD5;">NERVOUS SYSTEM</span>
+          <h3>How Breathing Controls Stress</h3>
+          <p class="science-summary">Your breath is the only autonomic function you can consciously steer in real time.</p>
+          <p class="science-detail">
+            When you inhale, your diaphragm flattens and your heart rate slightly speeds up. When you exhale slowly, the vagus nerve sends a signal to your heart to slow down—shifting your body from fight-or-flight into rest-and-digest.
+          </p>
+        </div>
+
+        <div class="science-card" style="background: #E9F5EF;">
+          <span class="science-category" style="color: #59A38C;">HEART HEALTH</span>
+          <h3>Heart Rate Variability (HRV)</h3>
+          <p class="science-summary">Slow, rhythmic breathing synchronizes your heart rate with your respiratory cycle.</p>
+          <p class="science-detail">
+            Practicing 5 to 6 breaths per minute increases Heart Rate Variability (HRV)—a key Apple Health biomarker linked to emotional resilience, lower anxiety, and better recovery.
+          </p>
+        </div>
+
+        <div class="science-card" style="background: #F1ECF9;">
+          <span class="science-category" style="color: #8579C6;">PHYSIOLOGY</span>
+          <h3>Why the Double Inhale Works</h3>
+          <p class="science-summary">The Physiological Sigh rapidly restores balance during moments of acute tension.</p>
+          <p class="science-detail">
+            Tiny air sacs in the lungs (alveoli) gradually collapse under stress. A deep inhale followed immediately by a top-up sip re-inflates them, making the long exhale far more effective at releasing carbon dioxide.
+          </p>
+        </div>
+
+        <div class="science-card" style="background: #FBF1E3;">
+          <span class="science-category" style="color: #C48A47;">BEST PRACTICE</span>
+          <h3>Nasal &amp; Diaphragmatic Breathing</h3>
+          <p class="science-summary">Always inhale gently through your nose and let your belly expand softly.</p>
+          <p class="science-detail">
+            Nasal breathing filters, warms, and humidifies incoming air while releasing nitric oxide, which widens blood vessels and improves oxygen circulation by up to 18%.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support & FAQ Section -->
+  <section id="support" class="section">
+    <div class="container">
+      <div class="support-box">
+        <div>
+          <span class="section-eyebrow">APP SUPPORT &amp; CARE</span>
+          <h2 class="section-title" style="margin-bottom: 12px;">Questions or Feedback?</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 24px;">
+            Spira is crafted to bring calm, clarity, and balance to your day. If you need assistance, have a feature request, or have questions about privacy, we are here to help.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="privacy-policy.html" class="btn-secondary">Privacy Policy</a>
+            <a href="terms-and-conditions.html" class="btn-secondary">Terms &amp; Conditions</a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h4>Does Spira collect or sell my personal data?</h4>
+            <p>No. Your breathing sessions, streaks, mood check-ins, and reminder settings are stored locally on your device. No account or sign-up is required.</p>
+          </div>
+          <div class="faq-item">
+            <h4>How does Apple Health integration work?</h4>
+            <p>When enabled in Insights &amp; Care, Spira writes completed breathing sessions as Mindful Minutes to Apple Health. Your HealthKit data never leaves your device.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Can I practice with my eyes closed?</h4>
+            <p>Yes. Spira uses subtle iOS Taptic Engine haptics at each phase transition so you can follow your inhale, hold, and exhale without looking at the screen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="Spira Icon" class="brand-icon" style="width: 34px; height: 34px;" />
+        <span>Spira</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#rhythms">Breathing Rhythms</a></li>
+        <li><a href="#science">Science</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 Spira — Mindful Breathing. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Breathing Preview Script -->
+  <script>
+    const PRESETS = {
+      box: {
+        science: 'Symmetrical breath holds stabilize heart rate variability (HRV) and sharpen prefrontal cortex focus.',
+        phases: [
+          { label: 'Inhale', sec: 4, instruction: 'Breathe in slowly and evenly through your nose', accent: '#5B9BD5', inner: '#EAF3FA', outer: '#D7E8F7', scale: 1.16 },
+          { label: 'Hold', sec: 4, instruction: 'Keep your lungs full and relax your shoulders', accent: '#8579C6', inner: '#F1ECF9', outer: '#E3DCF5', scale: 1.16 },
+          { label: 'Exhale', sec: 4, instruction: 'Release the air gently and steadily through your mouth', accent: '#59A38C', inner: '#E9F5EF', outer: '#D3EDE3', scale: 0.88 },
+          { label: 'Rest', sec: 4, instruction: 'Rest in stillness with empty lungs before the next cycle', accent: '#C48372', inner: '#F7E3DC', outer: '#F2D5CB', scale: 0.88 }
+        ]
+      },
+      relax: {
+        science: 'Making the exhale twice as long as the inhale strongly activates vagal tone and lowers cortisol.',
+        phases: [
+          { label: 'Inhale', sec: 4, instruction: 'Inhale quietly through your nose for 4 seconds', accent: '#8579C6', inner: '#F1ECF9', outer: '#E3DCF5', scale: 1.16 },
+          { label: 'Hold', sec: 7, instruction: 'Hold your breath gently and let tension melt away', accent: '#5B9BD5', inner: '#EAF3FA', outer: '#D7E8F7', scale: 1.16 },
+          { label: 'Exhale', sec: 8, instruction: 'Exhale completely through your mouth for 8 seconds', accent: '#9B7FB8', inner: '#F1ECF9', outer: '#E3DCF5', scale: 0.86 }
+        ]
+      },
+      energy: {
+        science: 'Rhythmic diaphragmatic expansion increases oxygen uptake and gently elevates alertness.',
+        phases: [
+          { label: 'Inhale', sec: 4, instruction: 'Draw a bright, energizing breath into your diaphragm', accent: '#C48A47', inner: '#FBF1E3', outer: '#F5E3C8', scale: 1.16 },
+          { label: 'Hold', sec: 2, instruction: 'Hold briefly at the top and feel the clarity', accent: '#C48372', inner: '#F7E3DC', outer: '#F2D5CB', scale: 1.16 },
+          { label: 'Exhale', sec: 4, instruction: 'Exhale crisply and smoothly, ready for the next breath', accent: '#59A38C', inner: '#E9F5EF', outer: '#D3EDE3', scale: 0.88 }
+        ]
+      },
+      sigh: {
+        science: 'Stanford neuroscience research shows the physiological sigh is the fastest real-time way to reduce autonomic arousal.',
+        phases: [
+          { label: 'Inhale', sec: 2, instruction: 'Take a deep inhale through your nose', accent: '#59A38C', inner: '#E9F5EF', outer: '#D3EDE3', scale: 1.08 },
+          { label: 'Top-up Sip', sec: 1, instruction: 'Take one more quick sip of air to fill your lungs', accent: '#5B9BD5', inner: '#EAF3FA', outer: '#D7E8F7', scale: 1.18 },
+          { label: 'Long Sigh', sec: 6, instruction: 'Sigh all the air out slowly through your mouth', accent: '#8579C6', inner: '#F1ECF9', outer: '#E3DCF5', scale: 0.86 }
+        ]
+      }
+    };
+
+    let currentPresetKey = 'box';
+    let phaseIndex = 0;
+    let remainingSec = PRESETS.box.phases[0].sec;
+    let intervalId = null;
+
+    const orbOuter = document.getElementById('orbOuter');
+    const orbInner = document.getElementById('orbInner');
+    const orbLabel = document.getElementById('orbLabel');
+    const orbTimer = document.getElementById('orbTimer');
+    const orbInstruction = document.getElementById('orbInstruction');
+    const presetScienceNote = document.getElementById('presetScienceNote');
+    const presetButtons = document.querySelectorAll('.preset-btn');
+
+    function applyPhaseUI(phase) {
+      orbLabel.textContent = phase.label;
+      orbLabel.style.color = phase.accent;
+      orbTimer.textContent = remainingSec;
+      orbInstruction.textContent = phase.instruction;
+      orbInner.style.backgroundColor = phase.inner;
+      orbOuter.style.backgroundColor = phase.outer;
+      orbOuter.style.transition = `transform ${phase.sec}s ease-in-out, background-color 0.6s ease`;
+      orbOuter.style.transform = `scale(${phase.scale})`;
+    }
+
+    function startCycle(presetKey) {
+      currentPresetKey = presetKey;
+      phaseIndex = 0;
+      const preset = PRESETS[presetKey];
+      remainingSec = preset.phases[0].sec;
+      presetScienceNote.innerHTML = '<strong>Science Note:</strong> ' + preset.science;
+      applyPhaseUI(preset.phases[0]);
+
+      if (intervalId) clearInterval(intervalId);
+      intervalId = setInterval(() => {
+        remainingSec -= 1;
+        if (remainingSec <= 0) {
+          const phases = PRESETS[currentPresetKey].phases;
+          phaseIndex = (phaseIndex + 1) % phases.length;
+          remainingSec = phases[phaseIndex].sec;
+          applyPhaseUI(phases[phaseIndex]);
+        } else {
+          orbTimer.textContent = remainingSec;
+        }
+      }, 1000);
+    }
+
+    presetButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        presetButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        startCycle(btn.getAttribute('data-preset'));
+      });
+    });
+
+    startCycle('box');
+  </script>
+</body>
+</html>
