@@ -62,6 +62,12 @@ a {
   transition: all 0.2s ease;
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--blue-accent);
+  outline-offset: 3px;
+}
+
 img {
   max-width: 100%;
   display: block;
@@ -179,6 +185,25 @@ img {
 .hero {
   padding: 68px 0 60px;
   position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(91, 155, 213, 0.14) 0%,
+    rgba(133, 121, 198, 0.1) 45%,
+    rgba(89, 163, 140, 0) 72%
+  );
+  pointer-events: none;
+  z-index: -1;
 }
 
 .hero-grid {
@@ -391,6 +416,24 @@ img {
   color: var(--text-secondary);
   text-align: center;
   min-height: 24px;
+}
+
+.orb-toggle-btn {
+  margin-top: 14px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  padding: 7px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.orb-toggle-btn:hover {
+  background: #E8E4DC;
+  transform: translateY(-1px);
 }
 
 .interactive-controls h3 {
@@ -688,6 +731,80 @@ img {
   color: var(--text-secondary);
 }
 
+/* Sister App Cross-Link Card */
+.sister-app-card {
+  margin-top: 24px;
+  background: linear-gradient(135deg, #F4F0FA 0%, #EFECE6 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 26px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sister-app-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.sister-app-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sister-app-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--purple-accent);
+}
+
+.sister-app-meta h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+}
+
+.sister-app-meta p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.sister-app-pill {
+  flex-shrink: 0;
+  background: #FFFFFF;
+  color: var(--purple-accent);
+  border: 1px solid rgba(133, 121, 198, 0.22);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 /* Legal Pages (Privacy Policy & Terms) */
 .legal-wrapper {
   padding: 56px 0 88px;
@@ -704,9 +821,50 @@ img {
 }
 
 .legal-header {
-  padding-bottom: 28px;
-  margin-bottom: 32px;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
   border-bottom: 1px solid var(--border-subtle);
+}
+
+.privacy-glance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.glance-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 7px 14px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.glance-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.legal-content a {
+  color: var(--blue-accent);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-content code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--bg-elevated);
+  padding: 2px 6px;
+  border-radius: 6px;
 }
 
 .legal-header h1 {
@@ -822,5 +980,11 @@ img {
   .interactive-card,
   .support-box {
     padding: 24px;
+  }
+
+  .sister-app-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 24px;
   }
 }
