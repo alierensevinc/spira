@@ -1,29 +1,30 @@
-# 🌬️ Spira — Mindful Breathing for Focus, Calm & Sleep
+# Spira - Box & Guided Breathing
 
-![Spira](assets/hero-banner.jpeg)
+![Spira](assets/icon.png)
 
-> **Stress less. Sleep better. Focus more.**
+> **Five evidence-based breathing rhythms with visual and Taptic guidance, mood check-ins and gentle daily reminders.**
 
-[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/spira-mindful-breathing/id6826373391)
+[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6826373391)
 
-## ✨ Key Features
+## Key Features
 
-- **Guided Rhythms**: Box Breathing, 4-7-8 Relax, Awake & Energy, Physiological Sigh and Custom Rhythm.
-- **Taptic Engine Haptics**: Breathe along without looking at the screen.
-- **Mindful Insights & Mood Check-Ins**: Track how you feel over time.
-- **Daily Micro-Reminders**: Gentle nudges to pause and breathe.
-- **Mindful Minutes Tracker**: Sessions logged to Apple Health.
+- **Box breathing**: Four equal phases to steady your mind before meetings, deep work or whenever your thoughts feel scattered.
+- **4-7-8 relax**: A long exhale that helps you wind down before sleep.
+- **Awake & energy**: A crisp rhythm to gently wake up body and mind in the morning.
+- **Physiological sigh**: A double inhale followed by a long sigh for moments of acute stress.
+- **Custom rhythm**: Set inhale, hold, exhale and rest durations independently to match your own pace.
+- **Daily micro-reminders**: Gentle local notifications at your preferred times to build a two-minute habit.
 
-## 📱 Screenshots
+## Screenshots
 
 <p align="center">
-  <img src="assets/screen-home.png" alt="Home" width="23%">
-  <img src="assets/screen-box.png" alt="Box Breathing" width="23%">
-  <img src="assets/screen-custom.png" alt="Custom Rhythm" width="23%">
-  <img src="assets/screen-insights.png" alt="Insights" width="23%">
+  <img src="assets/screen-1.png" alt="Home screen with breathing rhythms and streak" width="23%">
+  <img src="assets/screen-2.png" alt="Box breathing exercise in progress" width="23%">
+  <img src="assets/screen-3.png" alt="Custom rhythm builder with phase durations" width="23%">
+  <img src="assets/screen-4.png" alt="Insights with mood, mindful minutes and reminders" width="23%">
 </p>
 
-## ⚖️ Legal & Support
+## Legal & Support
 
 - [Landing Page](index.html)
 - [Privacy Policy](privacy-policy.html)
